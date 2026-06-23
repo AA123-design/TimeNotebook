@@ -1,0 +1,113 @@
+/*
+ * Copyright (c) 2025 Huawei Device Co., Ltd.
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *     http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+#ifndef RESOURCE_TABLE_H
+#define RESOURCE_TABLE_H
+
+#include<stdint.h>
+
+namespace OHOS {
+const int32_t STRING_ENTRYABILITY_DESC = 0x01000002;
+const int32_t STRING_ENTRYABILITY_LABEL = 0x01000003;
+const int32_t STRING_ABOUT = 0x01000004;
+const int32_t STRING_ADD_TAG = 0x01000005;
+const int32_t STRING_APP_NAME = 0x01000000;
+const int32_t STRING_APP_SUBTITLE = 0x01000006;
+const int32_t STRING_APP_TITLE = 0x01000007;
+const int32_t STRING_APP_VERSION = 0x01000008;
+const int32_t STRING_CANCEL = 0x01000009;
+const int32_t STRING_CLEAR_ALL_DATA = 0x0100000a;
+const int32_t STRING_CLEAR_ALL_MSG = 0x0100000b;
+const int32_t STRING_CLEAR_ALL_TITLE = 0x0100000c;
+const int32_t STRING_CONFIRM = 0x0100000d;
+const int32_t STRING_CONTENT_HINT = 0x0100000e;
+const int32_t STRING_COURSE_NAME = 0x0100000f;
+const int32_t STRING_COURSE_PROJECT = 0x01000010;
+const int32_t STRING_DARK_MODE = 0x01000011;
+const int32_t STRING_DATA_MANAGEMENT = 0x01000012;
+const int32_t STRING_DELETE = 0x01000013;
+const int32_t STRING_DELETE_CONFIRM_MSG = 0x01000014;
+const int32_t STRING_DELETE_CONFIRM_TITLE = 0x01000015;
+const int32_t STRING_DELETE_SUCCESS = 0x01000016;
+const int32_t STRING_DEV_FRAMEWORK = 0x01000017;
+const int32_t STRING_EDIT = 0x01000018;
+const int32_t STRING_EDIT_JOURNAL = 0x01000019;
+const int32_t STRING_EMPTY_HINT = 0x0100001a;
+const int32_t STRING_EMPTY_TITLE = 0x0100001b;
+const int32_t STRING_EXPORT_DATA = 0x0100001c;
+const int32_t STRING_FONT_SIZE = 0x0100001d;
+const int32_t STRING_INTERNET_REASON = 0x0100001e;
+const int32_t STRING_LOADING = 0x0100001f;
+const int32_t STRING_MODULE_DESC = 0x01000020;
+const int32_t STRING_MOOD_LABEL = 0x01000021;
+const int32_t STRING_NEW_JOURNAL = 0x01000022;
+const int32_t STRING_QUOTE_AUTHOR_DEFAULT = 0x01000023;
+const int32_t STRING_QUOTE_DEFAULT = 0x01000024;
+const int32_t STRING_SAVE = 0x01000025;
+const int32_t STRING_SAVE_SUCCESS = 0x01000026;
+const int32_t STRING_SETTINGS = 0x01000027;
+const int32_t STRING_SORT_NEWEST = 0x01000028;
+const int32_t STRING_SORT_OLDEST = 0x01000029;
+const int32_t STRING_SORT_ORDER = 0x0100002a;
+const int32_t STRING_TAG_HINT = 0x0100002b;
+const int32_t STRING_TITLE_HINT = 0x0100002c;
+const int32_t STRING_USER_PREFERENCES = 0x0100002d;
+const int32_t STRING_VALIDATION_EMPTY = 0x0100002e;
+const int32_t STRING_VALIDATION_HINT = 0x0100002f;
+const int32_t STRING_WEATHER_LABEL = 0x01000030;
+const int32_t COLOR_BACKGROUND = 0x01000031;
+const int32_t COLOR_CARD_BACKGROUND = 0x01000032;
+const int32_t COLOR_DIVIDER = 0x01000033;
+const int32_t COLOR_ERROR = 0x01000034;
+const int32_t COLOR_FAB_GRADIENT_END = 0x01000035;
+const int32_t COLOR_FAB_GRADIENT_START = 0x01000036;
+const int32_t COLOR_MOOD_SELECTED_BG = 0x01000037;
+const int32_t COLOR_PRIMARY = 0x01000038;
+const int32_t COLOR_PRIMARY_DARK = 0x01000039;
+const int32_t COLOR_PRIMARY_LIGHT = 0x0100003a;
+const int32_t COLOR_QUOTE_BACKGROUND = 0x0100003b;
+const int32_t COLOR_START_WINDOW_BACKGROUND = 0x0100003c;
+const int32_t COLOR_SUCCESS = 0x0100003d;
+const int32_t COLOR_SURFACE = 0x0100003e;
+const int32_t COLOR_TAG_BACKGROUND = 0x0100003f;
+const int32_t COLOR_TEXT_HINT = 0x01000040;
+const int32_t COLOR_TEXT_PRIMARY = 0x01000041;
+const int32_t COLOR_TEXT_SECONDARY = 0x01000042;
+const int32_t COLOR_WEATHER_SELECTED_BG = 0x01000043;
+const int32_t COLOR_WHITE = 0x01000044;
+const int32_t FLOAT_BORDER_RADIUS_LG = 0x01000045;
+const int32_t FLOAT_BORDER_RADIUS_MD = 0x01000046;
+const int32_t FLOAT_BORDER_RADIUS_SM = 0x01000047;
+const int32_t FLOAT_CARD_ELEVATION = 0x01000048;
+const int32_t FLOAT_FAB_SIZE = 0x01000049;
+const int32_t FLOAT_FONT_SIZE_BODY = 0x0100004a;
+const int32_t FLOAT_FONT_SIZE_LARGE = 0x0100004b;
+const int32_t FLOAT_FONT_SIZE_SMALL = 0x0100004c;
+const int32_t FLOAT_FONT_SIZE_TITLE = 0x0100004d;
+const int32_t FLOAT_FONT_SIZE_XLARGE = 0x0100004e;
+const int32_t FLOAT_ICON_SIZE_LG = 0x0100004f;
+const int32_t FLOAT_ICON_SIZE_MD = 0x01000050;
+const int32_t FLOAT_ICON_SIZE_SM = 0x01000051;
+const int32_t FLOAT_SPACING_LG = 0x01000052;
+const int32_t FLOAT_SPACING_MD = 0x01000053;
+const int32_t FLOAT_SPACING_SM = 0x01000054;
+const int32_t FLOAT_SPACING_XL = 0x01000055;
+const int32_t FLOAT_SPACING_XS = 0x01000056;
+const int32_t MEDIA_APP_ICON = 0x01000001;
+const int32_t MEDIA_ICON = 0x01000059;
+const int32_t MEDIA_STARTICON = 0x01000058;
+const int32_t PROFILE_MAIN_PAGES = 0x01000057;
+}
+#endif

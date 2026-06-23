@@ -1,0 +1,2347 @@
+{
+  "runtimeOS": "HarmonyOS",
+  "sdkInfo": "false:24:6.1.1.125:Release",
+  "fileList": {
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.AbilityConstant.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.appManager.d.ts"
+      ],
+      "parent": [
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\entryability\\EntryAbility.ets",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.UIAbility.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.Ability.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIAbilityContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.EnvironmentCallback.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.UIAbility.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.Ability.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.AbilityConstant.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.Want.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.window.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIAbilityContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.rpc.d.ts"
+      ],
+      "parent": [
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\entryability\\EntryAbility.ets",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIAbilityContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.AbilityLifecycleCallback.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.Want.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\entryability\\EntryAbility.ets",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.bundle.bundleManager.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.UIAbility.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIAbilityContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\ability\\abilityResult.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\ApplicationContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.dialogRequest.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.data.unifiedDataChannel.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIExtensionContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\FormEditExtensionContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\LiveFormExtensionContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.ability.featureAbility.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\ability\\startAbilityParameter.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.bundle.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\embedded_component.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.window.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\BaseContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.multimedia.image.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.UIContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.node.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.ConfigurationConstant.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.bundle.bundleManager.d.ts"
+      ],
+      "parent": [
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\entryability\\EntryAbility.ets",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.UIAbility.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIAbilityContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\ApplicationContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.AbilityLifecycleCallback.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.StartOptions.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\component\\navigation.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.ability.featureAbility.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\folder_stack.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\nav_destination.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\navigation.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.hilog.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\entryability\\EntryAbility.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\database\\DatabaseHelper.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\network\\QuoteService.ets"
+      ],
+      "error": false
+    },
+    "E:\\TimeNotebook\\entry\\src\\main\\ets\\database\\DatabaseHelper.ets": {
+      "mtimeMs": 1781614094311.339,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.data.relationalStore.d.ts",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\model\\JournalEntry.ets",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.hilog.d.ts"
+      ],
+      "parent": [
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\entryability\\EntryAbility.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\viewmodel\\JournalViewModel.ets"
+      ],
+      "error": true,
+      "errorCodes": [
+        28040
+      ]
+    },
+    "E:\\TimeNotebook\\entry\\src\\main\\ets\\entryability\\EntryAbility.ets": {
+      "mtimeMs": 1781614099312.2942,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.AbilityConstant.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.UIAbility.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.Want.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.window.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.hilog.d.ts",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\database\\DatabaseHelper.ets"
+      ],
+      "parent": [],
+      "error": true,
+      "errorCodes": [
+        28040
+      ]
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.appManager.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\ProcessInformation.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\ApplicationStateObserver.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\AbilityStateData.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\AppStateData.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\ProcessData.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.AbilityConstant.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\ProcessInformation.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.appManager.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.bundle.bundleManager.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.window.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.multimedia.image.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.resourceManager.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.rpc.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.UIContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.mediaquery.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.inspector.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.promptAction.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.router.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.observer.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIAbilityContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\Context.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\ApplicationContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\component\\navigation.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.componentSnapshot.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.dragController.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.data.unifiedDataChannel.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIExtensionContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\ability\\dataAbilityHelper.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.ability.featureAbility.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\app\\context.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.bundle.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.data.rdb.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.multimodalInput.pointer.d.ts",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\database\\DatabaseHelper.ets",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.data.relationalStore.d.ts",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\network\\QuoteService.ets",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.net.http.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.net.connection.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.net.socket.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.security.cert.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.security.cryptoFramework.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\graphics3d\\SceneResources.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\embedded_component.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\image.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.request.cacheDownload.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\nav_destination.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\navigation.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\pattern_lock.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\video.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.web.webview.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.print.d.ts",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\entryability\\EntryAbility.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\pages\\EditPage.ets"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\ProcessInformation.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.appManager.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.bundle.bundleManager.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.appManager.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\ApplicationContext.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\ApplicationStateObserver.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\AppStateData.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\AbilityStateData.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\ProcessData.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.appManager.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\AbilityStateData.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.appManager.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\ApplicationStateObserver.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\AppStateData.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.appManager.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\ApplicationStateObserver.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\ProcessData.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.appManager.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\ApplicationStateObserver.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.bundle.bundleManager.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\Metadata.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\ElementName.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.Want.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\ApplicationInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\AbilityInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\BundleInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\HapModuleInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\ExtensionAbilityInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\Skill.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\ProcessInformation.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\ApplicationInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\AbilityInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\BundleInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\HapModuleInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\ExtensionAbilityInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.window.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.StartOptions.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\Metadata.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.bundle.bundleManager.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\ApplicationInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\AbilityInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\HapModuleInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\ExtensionAbilityInfo.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\ElementName.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.bundle.bundleManager.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.CompletionHandler.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\ability\\connectOptions.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\AbilityStageContext.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\ApplicationInfo.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\Metadata.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\global\\resource.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.bundle.bundleManager.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.bundle.bundleManager.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\AbilityInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\BundleInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\ExtensionAbilityInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\Context.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\AbilityInfo.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\ApplicationInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\Metadata.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.bundle.bundleManager.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\Skill.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.bundle.bundleManager.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\HapModuleInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIAbilityContext.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\BundleInfo.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\ApplicationInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\HapModuleInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.bundle.bundleManager.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.bundle.bundleManager.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\HapModuleInfo.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\AbilityInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\ExtensionAbilityInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\Metadata.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.bundle.bundleManager.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.bundle.bundleManager.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\BundleInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIAbilityContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\ExtensionContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\AbilityStageContext.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\ExtensionAbilityInfo.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\ApplicationInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\Metadata.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.bundle.bundleManager.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\Skill.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.bundle.bundleManager.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\HapModuleInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\ExtensionContext.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\Skill.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.bundle.bundleManager.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\AbilityInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\ExtensionAbilityInfo.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\global\\resource.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\ApplicationInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.resourceManager.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.graphics.drawing.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\Graphics.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\units.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.Ability.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.AbilityConstant.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.Configuration.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.UIAbility.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIAbilityContext.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.AbilityConstant.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIServiceProxy.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIServiceExtensionConnectCallback.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.multimedia.image.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\AbilityInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\ability\\abilityResult.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\Context.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.dialogRequest.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\HapModuleInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.OpenLinkOptions.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.Want.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.StartOptions.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.Configuration.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.window.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\ability\\connectOptions.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.UIAbility.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.AtomicServiceOptions.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.ConfigurationConstant.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\AbilityStartCallback.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.UIAbility.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.observer.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.common.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\EmbeddableUIAbilityContext.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.rpc.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.UIAbility.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.multimedia.image.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\ability\\connectOptions.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.Configuration.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.ConfigurationConstant.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.Ability.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIAbilityContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.EnvironmentCallback.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\ExtensionContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\AbilityStageContext.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.ConfigurationConstant.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.Configuration.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.window.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIAbilityContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\ApplicationContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.systemConfiguration.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIExtensionContext.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\BaseContext.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.window.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\Context.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.common.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\app\\context.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.data.rdb.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.data.relationalStore.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.multimedia.image.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.graphics.colorSpaceManager.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.resourceManager.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.rpc.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.window.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.drawableDescriptor.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.graphics.drawing.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.UIContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIAbilityContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.StartOptions.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.componentSnapshot.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.data.unifiedDataChannel.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\PhotoEditorExtensionContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.bundle.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.multimodalInput.pointer.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\common.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.web.webview.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.UIContext.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.font.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.mediaquery.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.inspector.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.promptAction.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.router.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.componentUtils.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.node.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.animator.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.observer.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.animator.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.measure.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.componentSnapshot.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.dragController.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.multimedia.image.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.common.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.multimodalInput.pointer.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.window.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\BuilderNode.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\FrameNode.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\ComponentContent.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\NodeController.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\XComponentNode.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\common.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.node.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\BuilderNode.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\BuilderNode.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\BuilderNode.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\BuilderNode.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\NodeController.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\FrameNode.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\FrameNode.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\Graphics.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\Graphics.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\RenderNode.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\XComponentNode.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\Content.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\ComponentContent.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\ComponentContent.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\NodeContent.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.window.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.UIContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.observer.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\content_slot.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\node_container.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.graphics.colorSpaceManager.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.multimedia.image.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.graphics.drawing.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.componentSnapshot.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.resourceManager.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\global\\rawFileDescriptor.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\global\\resource.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.drawableDescriptor.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.multimedia.image.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\Context.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\global\\rawFileDescriptor.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.resourceManager.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.drawableDescriptor.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.multimedia.image.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.graphics.drawing.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.resourceManager.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\image.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\tab_content.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.graphics.drawing.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.multimedia.image.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.graphics.common2D.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.graphics.colorSpaceManager.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\global\\resource.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.drawableDescriptor.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\Graphics.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\canvas.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\image.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.graphics.text.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.graphics.common2D.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.graphics.drawing.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\Graphics.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.graphics.text.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.font.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.UIContext.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.mediaquery.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.UIContext.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.inspector.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.UIContext.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.promptAction.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.UIContext.d.ts",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\pages\\HomePage.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\pages\\DetailPage.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\pages\\EditPage.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\pages\\SettingsPage.ets",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\action_sheet.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\alert_dialog.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\common.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\custom_dialog_controller.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.router.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.UIContext.d.ts",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\pages\\SplashPage.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\pages\\HomePage.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\pages\\DetailPage.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\pages\\EditPage.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\pages\\SettingsPage.ets"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.componentUtils.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.UIContext.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.animator.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.UIContext.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.observer.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIAbilityContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\component\\navigation.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.node.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.UIContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\common.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.measure.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.UIContext.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.componentSnapshot.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.multimedia.image.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.graphics.colorSpaceManager.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.UIContext.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.dragController.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.data.unifiedDataChannel.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.UIContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\common.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.common.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIAbilityContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIExtensionContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\AbilityStageContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\ApplicationContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\BaseContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\Context.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\ExtensionContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\FormExtensionContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\FormEditExtensionContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\LiveFormExtensionContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\EventHub.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\VpnExtensionContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\EmbeddableUIAbilityContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\PhotoEditorExtensionContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIServiceProxy.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIServiceExtensionConnectCallback.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\ability\\abilityResult.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\AbilityStartCallback.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\ability\\connectOptions.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\ability\\dataAbilityHelper.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\AgentCard.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\AgentHostProxy.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\AgentExtensionContext.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.UIContext.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.multimodalInput.pointer.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.multimedia.image.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.UIContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\common.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\BuilderNode.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.UIContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\FrameNode.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\Graphics.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.node.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\ComponentContent.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\XComponentNode.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\NodeController.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.UIContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\FrameNode.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\Graphics.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.node.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\FrameNode.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.UIContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\RenderNode.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\Graphics.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\Graphics.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\ComponentContent.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.node.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\BuilderNode.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\NodeController.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\XComponentNode.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\NodeContent.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\canvas.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\Graphics.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.graphics.drawing.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.graphics.common2D.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\global\\resource.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.node.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\BuilderNode.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\FrameNode.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\RenderNode.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\NodeController.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\common.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\particle.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\units.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\RenderNode.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\Graphics.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.node.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\FrameNode.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\XComponentNode.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.UIContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\BuilderNode.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\FrameNode.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.node.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\Content.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.node.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\ComponentContent.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\NodeContent.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\ComponentContent.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\BuilderNode.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\Content.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.UIContext.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.node.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\FrameNode.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\common.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\NodeContent.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\Content.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\FrameNode.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.node.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\component\\navigation.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.window.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.observer.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIServiceProxy.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIAbilityContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.common.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIExtensionContext.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIServiceExtensionConnectCallback.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIAbilityContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.common.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIExtensionContext.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\ability\\abilityResult.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.Want.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIAbilityContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\AbilityStartCallback.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.common.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIExtensionContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\FormEditExtensionContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\PhotoEditorExtensionContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.ability.featureAbility.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\Context.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\EventHub.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\ApplicationInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\ApplicationContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\BaseContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.resourceManager.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.contextConstant.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIAbilityContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\ApplicationContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.common.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\ExtensionContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\AbilityStageContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\common.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.print.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.dialogRequest.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.Want.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIAbilityContext.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.OpenLinkOptions.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.CompletionHandler.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIAbilityContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIExtensionContext.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.StartOptions.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.contextConstant.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.multimedia.image.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.bundle.bundleManager.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.CompletionHandler.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.window.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIAbilityContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.AtomicServiceOptions.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIExtensionContext.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\ability\\connectOptions.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\ElementName.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.rpc.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIAbilityContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.common.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIExtensionContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.ability.featureAbility.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.AtomicServiceOptions.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.CompletionHandlerForAtomicService.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.StartOptions.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIAbilityContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIExtensionContext.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\AbilityStartCallback.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\ability\\abilityResult.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.CompletionHandlerForAbilityStartCallback.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIAbilityContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.common.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\EventHub.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\Context.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.common.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\ApplicationContext.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\Context.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\ProcessInformation.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.ConfigurationConstant.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.Want.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.window.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.EnvironmentCallback.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.AbilityLifecycleCallback.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.ApplicationStateChangeCallback.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.systemConfiguration.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\Context.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.common.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.contextConstant.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\Context.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.StartOptions.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.EnvironmentCallback.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.AbilityConstant.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.Configuration.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\ApplicationContext.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.AbilityLifecycleCallback.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.UIAbility.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.window.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\ApplicationContext.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.ApplicationStateChangeCallback.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\ApplicationContext.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.systemConfiguration.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.ConfigurationConstant.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\ApplicationContext.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.CompletionHandler.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\ElementName.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.OpenLinkOptions.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.StartOptions.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.CompletionHandlerForAtomicService.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.AtomicServiceOptions.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.CompletionHandlerForAbilityStartCallback.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\AbilityStartCallback.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.data.unifiedDataChannel.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.multimedia.image.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.Want.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.dragController.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\common.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIExtensionContext.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.ConfigurationConstant.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\ExtensionContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.Want.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.StartOptions.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.OpenLinkOptions.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.AtomicServiceOptions.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\ability\\abilityResult.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\ability\\connectOptions.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIServiceProxy.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIServiceExtensionConnectCallback.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.common.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\FormEditExtensionContext.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\AbilityStageContext.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\HapModuleInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.Configuration.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\ElementName.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\Context.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.common.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\ExtensionContext.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\HapModuleInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.Configuration.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\Context.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundleManager\\ExtensionAbilityInfo.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.common.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIExtensionContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\FormExtensionContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\LiveFormExtensionContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\VpnExtensionContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\PhotoEditorExtensionContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\AgentExtensionContext.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\FormExtensionContext.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\ExtensionContext.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.common.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\FormEditExtensionContext.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIExtensionContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.Want.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\ability\\abilityResult.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.common.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\LiveFormExtensionContext.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\ExtensionContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.Want.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.common.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\VpnExtensionContext.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\ExtensionContext.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.common.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\EmbeddableUIAbilityContext.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\UIAbilityContext.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.common.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\PhotoEditorExtensionContext.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\ExtensionContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\ability\\abilityResult.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.multimedia.image.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.common.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\ability\\dataAbilityHelper.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\data\\rdb\\resultSet.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\ability\\dataAbilityOperation.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\ability\\dataAbilityResult.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.data.dataAbility.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.data.rdb.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.common.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.ability.featureAbility.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\AgentCard.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.common.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\AgentExtensionContext.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\AgentHostProxy.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.common.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\AgentExtensionContext.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\AgentCard.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\ExtensionContext.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.common.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\data\\rdb\\resultSet.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\ability\\dataAbilityHelper.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.data.rdb.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\ability\\dataAbilityOperation.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.ability.featureAbility.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.data.dataAbility.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.data.rdb.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\ability\\dataAbilityHelper.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\ability\\dataAbilityResult.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\ability\\dataAbilityHelper.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.data.dataAbility.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.data.rdb.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\ability\\dataAbilityHelper.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\ability\\dataAbilityOperation.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.data.rdb.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\data\\rdb\\resultSet.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\BaseContext.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\ability\\dataAbilityHelper.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\ability\\dataAbilityOperation.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.data.dataAbility.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.ability.featureAbility.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.Want.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\ability\\startAbilityParameter.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\ability\\abilityResult.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\app\\appVersionInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\app\\context.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\ability\\dataAbilityHelper.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\ability\\connectOptions.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\app\\processInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.window.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\ability\\dataAbilityOperation.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\ability\\startAbilityParameter.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.Want.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.ability.featureAbility.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\app\\appVersionInfo.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.ability.featureAbility.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\app\\context.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\app\\context.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundle\\applicationInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\app\\processInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundle\\elementName.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\BaseContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundle\\hapModuleInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\app\\appVersionInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundle\\abilityInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.bundle.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.ability.featureAbility.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\app\\processInfo.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.ability.featureAbility.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\app\\context.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundle\\applicationInfo.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundle\\moduleInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundle\\customizeData.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\app\\context.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundle\\abilityInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.bundle.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundle\\bundleInfo.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundle\\elementName.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\app\\context.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundle\\hapModuleInfo.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundle\\abilityInfo.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\app\\context.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundle\\bundleInfo.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundle\\abilityInfo.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundle\\applicationInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundle\\customizeData.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.bundle.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\app\\context.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundle\\hapModuleInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.bundle.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundle\\bundleInfo.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.bundle.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundle\\applicationInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundle\\abilityInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.Want.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.multimedia.image.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundle\\bundleInfo.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\app\\context.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundle\\abilityInfo.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundle\\moduleInfo.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundle\\applicationInfo.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundle\\customizeData.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundle\\applicationInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundle\\abilityInfo.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundle\\bundleInfo.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundle\\abilityInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundle\\applicationInfo.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\bundle\\hapModuleInfo.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.bundle.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.data.relationalStore.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\BaseContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.data.sendableRelationalStore.d.ets"
+      ],
+      "parent": [
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\database\\DatabaseHelper.ets",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.data.sendableRelationalStore.d.ets"
+      ],
+      "error": false
+    },
+    "E:\\TimeNotebook\\entry\\src\\main\\ets\\model\\JournalEntry.ets": {
+      "mtimeMs": 1781608186169.2336,
+      "children": [],
+      "parent": [
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\database\\DatabaseHelper.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\pages\\HomePage.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\viewmodel\\JournalViewModel.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\components\\JournalCard.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\pages\\DetailPage.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\pages\\EditPage.ets"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.data.sendableRelationalStore.d.ets": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\arkts\\@arkts.collections.d.ets",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\arkts\\@arkts.lang.d.ets",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.data.relationalStore.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.data.relationalStore.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\arkts\\@arkts.collections.d.ets": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\arkts\\@arkts.lang.d.ets"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.data.sendableRelationalStore.d.ets"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\arkts\\@arkts.lang.d.ets": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.data.sendableRelationalStore.d.ets",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\arkts\\@arkts.collections.d.ets"
+      ],
+      "error": false
+    },
+    "E:\\TimeNotebook\\entry\\src\\main\\ets\\utils\\Constants.ets": {
+      "mtimeMs": 1781608236572.2886,
+      "children": [],
+      "parent": [
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\pages\\SplashPage.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\pages\\HomePage.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\network\\QuoteService.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\pages\\EditPage.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\components\\MoodSelector.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\components\\WeatherSelector.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\pages\\SettingsPage.ets"
+      ],
+      "error": false
+    },
+    "E:\\TimeNotebook\\entry\\src\\main\\ets\\pages\\SplashPage.ets": {
+      "mtimeMs": 1781612661739.7368,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.router.d.ts",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\utils\\Constants.ets"
+      ],
+      "parent": [],
+      "error": true,
+      "errorCodes": [
+        28007
+      ]
+    },
+    "E:\\TimeNotebook\\entry\\src\\main\\ets\\viewmodel\\JournalViewModel.ets": {
+      "mtimeMs": 1781608397949.091,
+      "children": [
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\database\\DatabaseHelper.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\model\\JournalEntry.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\utils\\IdGenerator.ets"
+      ],
+      "parent": [
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\pages\\HomePage.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\pages\\DetailPage.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\pages\\EditPage.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\pages\\SettingsPage.ets"
+      ],
+      "error": false
+    },
+    "E:\\TimeNotebook\\entry\\src\\main\\ets\\model\\QuoteModel.ets": {
+      "mtimeMs": 1781608188358.169,
+      "children": [],
+      "parent": [
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\pages\\HomePage.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\network\\QuoteService.ets"
+      ],
+      "error": false
+    },
+    "E:\\TimeNotebook\\entry\\src\\main\\ets\\network\\QuoteService.ets": {
+      "mtimeMs": 1781614104139.877,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.net.http.d.ts",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\model\\QuoteModel.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\utils\\Constants.ets",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.hilog.d.ts"
+      ],
+      "parent": [
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\pages\\HomePage.ets"
+      ],
+      "error": false
+    },
+    "E:\\TimeNotebook\\entry\\src\\main\\ets\\components\\JournalCard.ets": {
+      "mtimeMs": 1781608284826.7332,
+      "children": [
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\model\\JournalEntry.ets"
+      ],
+      "parent": [
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\pages\\HomePage.ets"
+      ],
+      "error": false
+    },
+    "E:\\TimeNotebook\\entry\\src\\main\\ets\\components\\DateGroupHeader.ets": {
+      "mtimeMs": 1781608267191.2617,
+      "children": [
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\utils\\DateUtils.ets"
+      ],
+      "parent": [
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\pages\\HomePage.ets"
+      ],
+      "error": false
+    },
+    "E:\\TimeNotebook\\entry\\src\\main\\ets\\components\\EmptyState.ets": {
+      "mtimeMs": 1781608255989.3323,
+      "children": [],
+      "parent": [
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\pages\\HomePage.ets"
+      ],
+      "error": false
+    },
+    "E:\\TimeNotebook\\entry\\src\\main\\ets\\utils\\DateUtils.ets": {
+      "mtimeMs": 1781608250267.1267,
+      "children": [],
+      "parent": [
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\pages\\HomePage.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\components\\DateGroupHeader.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\pages\\DetailPage.ets"
+      ],
+      "error": false
+    },
+    "E:\\TimeNotebook\\entry\\src\\main\\ets\\pages\\HomePage.ets": {
+      "mtimeMs": 1782105437191.3777,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.router.d.ts",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\viewmodel\\JournalViewModel.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\model\\JournalEntry.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\network\\QuoteService.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\components\\JournalCard.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\components\\DateGroupHeader.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\components\\EmptyState.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\utils\\DateUtils.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\utils\\Constants.ets"
+      ],
+      "parent": [],
+      "error": true,
+      "errorCodes": [
+        28007
+      ]
+    },
+    "E:\\TimeNotebook\\entry\\src\\main\\ets\\utils\\IdGenerator.ets": {
+      "mtimeMs": 1781613002558.1533,
+      "children": [],
+      "parent": [
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\viewmodel\\JournalViewModel.ets"
+      ],
+      "error": false,
+      "errorCodes": [
+        29
+      ]
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.net.http.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.net.connection.d.ts"
+      ],
+      "parent": [
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\network\\QuoteService.ets",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.net.connection.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.net.connection.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.net.http.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.net.socket.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.net.http.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.net.socket.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.net.socket.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.net.connection.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.security.cert.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.net.connection.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.security.cert.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.security.cryptoFramework.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.net.socket.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.web.webview.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.security.cryptoFramework.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.security.cert.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\TimeNotebook\\entry\\src\\main\\ets\\pages\\DetailPage.ets": {
+      "mtimeMs": 1781613660986.3064,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.router.d.ts",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\viewmodel\\JournalViewModel.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\model\\JournalEntry.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\utils\\DateUtils.ets",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.promptAction.d.ts"
+      ],
+      "parent": [],
+      "error": true,
+      "errorCodes": [
+        28007
+      ]
+    },
+    "E:\\TimeNotebook\\entry\\src\\main\\ets\\components\\MoodSelector.ets": {
+      "mtimeMs": 1781613630415.3542,
+      "children": [
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\utils\\Constants.ets"
+      ],
+      "parent": [
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\pages\\EditPage.ets"
+      ],
+      "error": false
+    },
+    "E:\\TimeNotebook\\entry\\src\\main\\ets\\components\\WeatherSelector.ets": {
+      "mtimeMs": 1781613635345.859,
+      "children": [
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\utils\\Constants.ets"
+      ],
+      "parent": [
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\pages\\EditPage.ets"
+      ],
+      "error": false
+    },
+    "E:\\TimeNotebook\\entry\\src\\main\\ets\\pages\\EditPage.ets": {
+      "mtimeMs": 1781613821611.4692,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.router.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\viewmodel\\JournalViewModel.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\model\\JournalEntry.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\components\\MoodSelector.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\components\\WeatherSelector.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\utils\\Constants.ets",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.promptAction.d.ts"
+      ],
+      "parent": [],
+      "error": true,
+      "errorCodes": [
+        28007,
+        28040
+      ]
+    },
+    "E:\\TimeNotebook\\entry\\src\\main\\ets\\pages\\SettingsPage.ets": {
+      "mtimeMs": 1781608414297.864,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.router.d.ts",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\viewmodel\\JournalViewModel.ets",
+        "E:\\TimeNotebook\\entry\\src\\main\\ets\\utils\\Constants.ets",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.promptAction.d.ts"
+      ],
+      "parent": [],
+      "error": true,
+      "errorCodes": [
+        28007
+      ]
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\action_sheet.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.promptAction.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.promptAction.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\alert_dialog.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.promptAction.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\canvas.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.graphics.drawing.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\FrameNode.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.data.uniformTypeDescriptor.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\common.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.multimodalInput.intentionCode.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\common.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\ImageModifier.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\common.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\SymbolGlyphModifier.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\common.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.shape.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\common.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.matrix4.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\common.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\image.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.graphics.uiEffect.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\common.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.theme.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\common.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\with_theme.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\common.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.dragController.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.dragController.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\Context.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.multimodalInput.pointer.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.multimedia.image.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.data.unifiedDataChannel.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.data.unifiedDataChannel.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.data.uniformTypeDescriptor.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.data.unifiedDataChannel.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.data.unifiedDataChannel.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.multimodalInput.intentionCode.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\ImageModifier.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\SymbolGlyphModifier.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.shape.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.shape.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.shape.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.shape.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.matrix4.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.observer.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.observer.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.observer.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.UIContext.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\Graphics.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.graphics.uiEffect.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.graphics.uiEffect.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\ComponentContent.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.theme.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.promptAction.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.graphics.scene.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\graphics3d\\ScenePostProcessSettings.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\graphics3d\\SceneTypes.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\graphics3d\\SceneTypes.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\graphics3d\\SceneResources.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\graphics3d\\SceneResources.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\graphics3d\\SceneNodes.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\graphics3d\\Scene.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\graphics3d\\Scene.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\component3d.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\component3d.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.graphics.scene.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\graphics3d\\ScenePostProcessSettings.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.graphics.scene.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\graphics3d\\SceneNodes.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\graphics3d\\SceneTypes.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.graphics.scene.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\graphics3d\\SceneResources.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\graphics3d\\SceneNodes.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\graphics3d\\Scene.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\graphics3d\\SceneResources.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\graphics3d\\SceneTypes.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.graphics.scene.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\graphics3d\\SceneNodes.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\graphics3d\\Scene.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\graphics3d\\SceneNodes.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\graphics3d\\SceneResources.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\graphics3d\\Scene.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\graphics3d\\SceneTypes.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\graphics3d\\ScenePostProcessSettings.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.graphics.scene.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\graphics3d\\Scene.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\graphics3d\\Scene.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\graphics3d\\SceneResources.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\graphics3d\\SceneNodes.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\graphics3d\\SceneTypes.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.graphics.scene.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\graphics3d\\SceneNodes.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\content_slot.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.node.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\custom_dialog_controller.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.promptAction.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\embedded_component.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.Want.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.app.ability.Want.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\folder_stack.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.window.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.request.cacheDownload.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\image.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\image.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.drawableDescriptor.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.graphics.drawing.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.graphics.drawing.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.matrix4.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.request.cacheDownload.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\nav_destination.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.window.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\navigation.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.window.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\node_container.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.node.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\particle.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\Graphics.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\Graphics.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\Graphics.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\pattern_lock.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\CommonModifier.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\tabs.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\tabs.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\CommonModifier.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\tab_content.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.drawableDescriptor.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.graphics.text.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.graphics.drawing.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.graphics.common2D.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\text_common.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.inputMethod.ExtraConfig.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\text_common.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\text_common.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.graphics.text.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.graphics.text.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.graphics.text.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.graphics.text.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.graphics.text.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.graphics.text.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.inputMethod.ExtraConfig.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.intl.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\time_picker.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\time_picker.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.intl.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\with_theme.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.arkui.theme.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\units.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\global\\resource.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\Graphics.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\Graphics.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\arkui\\Graphics.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\video.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.web.webview.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.security.cert.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.multimedia.image.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.print.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.web.netErrorList.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\web.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\build-tools\\ets-loader\\declarations\\web.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.web.webview.d.ts"
+      ],
+      "parent": [],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.print.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.base.d.ts",
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\application\\Context.d.ts"
+      ],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.web.webview.d.ts"
+      ],
+      "error": false
+    },
+    "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.web.netErrorList.d.ts": {
+      "mtimeMs": 1779488200000,
+      "children": [],
+      "parent": [
+        "E:\\Huawei\\DevEcoStudio\\sdk\\default\\openharmony\\ets\\api\\@ohos.web.webview.d.ts"
+      ],
+      "error": false
+    }
+  }
+}

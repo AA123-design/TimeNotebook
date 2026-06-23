@@ -1,0 +1,20 @@
+# HarmonyOS project
+/build/
+/.hvigor/
+/local.properties
+/.idea/
+*.iml
+
+# Dependencies
+/node_modules/
+/oh_modules/
+
+# IDE
+/.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Preview
+/preview/
